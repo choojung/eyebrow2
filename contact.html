@@ -34,7 +34,10 @@
       <header>
         <div class="nav-bar">
           <div class="logo">OOO <span>BEAUTY</span></div>
-          <nav class="nav-links">
+
+          <button class="menu-toggle" aria-label="메뉴 열기">☰</button>
+
+          <nav class="nav-links" id="navLinks">
             <a href="index.html">HOME</a>
             <a href="about.html">ABOUT</a>
             <a href="services.html">SERVICE</a>
@@ -296,5 +299,23 @@
         </div>
       </footer>
     </div>
+    <script>
+      const menuToggle = document.querySelector(".menu-toggle");
+      const navLinks = document.getElementById("navLinks");
+
+      if (menuToggle && navLinks) {
+        menuToggle.addEventListener("click", () => {
+          // 메뉴 보이기/숨기기 토글
+          navLinks.classList.toggle("active");
+
+          // 버튼 아이콘 변경 (☰ <-> ✕)
+          if (navLinks.classList.contains("active")) {
+            menuToggle.innerText = "✕";
+          } else {
+            menuToggle.innerText = "☰";
+          }
+        });
+      }
+    </script>
   </body>
 </html>

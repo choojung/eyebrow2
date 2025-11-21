@@ -56,7 +56,12 @@ header {
   background: rgba(255, 239, 239, 0.92);
   border-bottom: 1px solid rgba(0, 0, 0, 0.03);
 }
-
+@media (max-width: 600px) {
+  .grid-header {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
 .nav-bar {
   max-width: var(--max-width);
   margin: 0 auto;
@@ -694,3 +699,58 @@ footer {
     bottom: 16px;
   }
 }
+/* --- 모바일 메뉴 수정 코드 시작 --- */
+
+/* 기본적으로 햄버거 버튼은 숨김 (PC 화면) */
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+  color: var(--color-text-main);
+  padding: 0;
+}
+
+/* 800px 이하(태블릿/모바일) 화면 설정 */
+@media (max-width: 800px) {
+  /* 1. 햄버거 버튼 보이기 */
+  .menu-toggle {
+    display: block;
+  }
+
+  /* 2. 메뉴 박스 디자인 (평소엔 숨김) */
+  .nav-links {
+    display: none; /* 기본 숨김 */
+    position: absolute;
+    top: 100%; /* 헤더 바로 아래 위치 */
+    left: 0;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.98);
+    flex-direction: column;
+    padding: 20px 0;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    gap: 25px; /* 메뉴 간격 넓게 */
+    border-top: 1px solid rgba(0, 0, 0, 0.05);
+  }
+
+  /* 3. 자바스크립트로 'active' 클래스가 붙으면 보이기 */
+  .nav-links.active {
+    display: flex;
+  }
+
+  /* 모바일 메뉴 폰트 크기 키우기 */
+  .nav-links a {
+    font-size: 1.1rem;
+    font-weight: 500;
+    display: block;
+    width: 100%;
+  }
+
+  /* 밑줄 효과 제거 (모바일엔 안 어울림) */
+  .nav-links a::after {
+    display: none;
+  }
+}
+/* --- 모바일 메뉴 수정 코드 끝 --- */
