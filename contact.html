@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>CONTACT – OOO BEAUTY</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="site-wrap">
+      <div class="fab-stack">
+        <a href="tel:01000000000" class="fab fab-phone"><span>📞</span></a>
+        <a href="sms:01000000000" class="fab fab-chat"><span>💬</span></a>
+        <a
+          href="https://instagram.com"
+          target="_blank"
+          class="fab fab-instagram"
+          ><span>◎</span></a
+        >
+        <a
+          href="https://open.kakao.com/o/XXXXXXX"
+          target="_blank"
+          class="fab fab-kakao"
+        >
+          <span>💛</span>
+        </a>
+        <a href="contact.html" class="fab fab-form"><span>📝</span></a>
+      </div>
+
+      <header>
+        <div class="nav-bar">
+          <div class="logo">OOO <span>BEAUTY</span></div>
+          <nav class="nav-links">
+            <a href="index.html">HOME</a>
+            <a href="about.html">ABOUT</a>
+            <a href="services.html">SERVICE</a>
+            <a href="portfolio.html">PORTFOLIO</a>
+            <a href="contact.html">CONTACT</a>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <!-- PRICING -->
+        <section>
+          <div class="container">
+            <div class="section-label">PRICING</div>
+            <h1 class="section-title">투명하고 정직한 시술 가이드</h1>
+            <p class="section-sub">
+              모든 시술은 사전 상담 후 진행되며, 추가 비용 없이 아래 금액
+              기준으로 안내해 드립니다.
+            </p>
+
+            <div class="price-table">
+              <div class="price-card">
+                <div class="price-title">LASH · 속눈썹</div>
+                <div class="price-item">
+                  <span>내츄럴</span><span>50,000원</span>
+                </div>
+                <div class="price-item">
+                  <span>볼륨 라인</span><span>70,000원</span>
+                </div>
+                <div class="price-item">
+                  <span>카밍 컬 / 꼬리 포인트</span><span>80,000원</span>
+                </div>
+                <div class="price-item">
+                  <span>리필 (2주 이내)</span><span>30,000원</span>
+                </div>
+              </div>
+
+              <div class="price-card">
+                <div class="price-title">BROW · 눈썹 반영구</div>
+                <div class="price-item">
+                  <span>자연결 브로우</span><span>250,000원</span>
+                </div>
+                <div class="price-item">
+                  <span>콤보 브로우</span><span>300,000원</span>
+                </div>
+                <div class="price-item">
+                  <span>파우더 브로우</span><span>230,000원</span>
+                </div>
+              </div>
+
+              <div class="price-card">
+                <div class="price-title">LIP · 립 타투</div>
+                <div class="price-item">
+                  <span>풀립 (전체)</span><span>300,000원</span>
+                </div>
+                <div class="price-item">
+                  <span>그라데이션 립</span><span>250,000원</span>
+                </div>
+                <div class="price-item">
+                  <span>리터치 1회</span><span>50,000원</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- CONTACT FORM -->
+        <section>
+          <div class="container">
+            <div class="section-label">CONTACT</div>
+            <h2 class="section-title">Private Consultation</h2>
+            <p class="section-sub">
+              1:1 상담을 통해 인상과 조화되는 디자인을 제안드립니다. 아래 정보를
+              남겨주시면 빠르게 연락드리겠습니다.
+            </p>
+
+            <div class="contact-grid">
+              <div class="contact-form">
+                <form action="#" method="post">
+                  <div class="form-row">
+                    <div style="flex: 1 1 140px">
+                      <label for="name">이름</label>
+                      <input
+                        id="name"
+                        type="text"
+                        placeholder="성함을 입력해주세요"
+                        required
+                      />
+                    </div>
+                    <div style="flex: 1 1 160px">
+                      <label for="phone">연락처</label>
+                      <input
+                        id="phone"
+                        type="tel"
+                        placeholder="010-0000-0000"
+                        required
+                      />
+                    </div>
+                  </div>
+
+                  <div class="form-row" style="margin-top: 12px">
+                    <div style="flex: 1 1 160px">
+                      <label for="service">희망 시술</label>
+                      <select id="service">
+                        <option value="">선택해주세요</option>
+                        <option value="lash">속눈썹 LASH</option>
+                        <option value="brow">눈썹 BROW</option>
+                        <option value="lip">립 LIP</option>
+                        <option value="combo">복수 시술 상담</option>
+                      </select>
+                    </div>
+                    <div style="flex: 1 1 160px">
+                      <label for="date">희망 방문 날짜</label>
+                      <input
+                        id="date"
+                        type="text"
+                        placeholder="예: 5월 둘째 주 평일 저녁"
+                      />
+                    </div>
+                  </div>
+
+                  <div style="margin-top: 12px">
+                    <label for="message">문의 내용</label>
+                    <textarea
+                      id="message"
+                      placeholder="원하시는 분위기, 현재 고민, 참고 사항 등을 자유롭게 남겨주세요."
+                    ></textarea>
+                  </div>
+
+                  <div
+                    style="
+                      margin-top: 18px;
+                      display: flex;
+                      justify-content: flex-end;
+                    "
+                  >
+                    <button type="submit" class="btn btn-primary">
+                      문의 남기기
+                    </button>
+                  </div>
+                </form>
+              </div>
+
+              <div class="contact-info">
+                <h3>Visit OOO BEAUTY</h3>
+                <p>📍 서울특별시 OOO구 OOO로 XX, O층 OOO호</p>
+                <p>⏰ 운영 시간: 11:00 – 21:00 (예약제 운영)</p>
+                <p>📞 010-0000-0000</p>
+                <p>📸 Instagram: @ooo_beauty</p>
+                <span class="info-tag">주차 가능 · 예약 우선 안내</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- LOCATION / MAP -->
+        <section>
+          <div class="container">
+            <div class="section-label">LOCATION</div>
+            <h2 class="section-title">오시는 길</h2>
+            <p class="section-sub">
+              지하철 ○○역 ○번 출구 도보 ○분 거리에 위치해 있습니다. 아래 지도를
+              참고해 편하게 방문해주세요.
+            </p>
+
+            <div
+              style="
+                border-radius: 24px;
+                overflow: hidden;
+                box-shadow: var(--shadow-soft);
+                background: #fff;
+              "
+            >
+              <!-- 여기 src만 실제 구글지도 embed 코드로 교체해서 사용하면 됨 -->
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1119.0456043708184!2d127.04826480897896!3d37.50464103686618!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x357ca40f912170b3%3A0xcf2312ca84f0cc53!2z7ISg66aJ7Jet!5e0!3m2!1sko!2skr!4v1763603955190!5m2!1sko!2skr"
+                width="100%"
+                height="360"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+          </div>
+        </section>
+        <!-- TRANSIT & PARKING INFO -->
+        <section>
+          <div class="container">
+            <div class="section-label">GUIDE</div>
+            <h2 class="section-title">지하철 · 주차 안내</h2>
+            <p class="section-sub">방문 시 참고해주세요.</p>
+
+            <div
+              style="
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+                gap: 20px;
+              "
+            >
+              <!-- Subway -->
+              <div
+                style="
+                  background: #fff;
+                  border-radius: 24px;
+                  padding: 22px 24px;
+                  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+                "
+              >
+                <h3
+                  style="
+                    margin-bottom: 8px;
+                    font-size: 1.05rem;
+                    color: var(--color-mint);
+                  "
+                >
+                  🚇 지하철 안내
+                </h3>
+                <p style="margin: 6px 0; font-size: 0.9rem">
+                  · ○○역 ○번 출구 도보 3분<br />
+                  · ○○역과 ○○역 사이, 역세권 위치<br />
+                  · 비 오는 날에도 접근이 편한 구조
+                </p>
+              </div>
+
+              <!-- Parking -->
+              <div
+                style="
+                  background: #fff;
+                  border-radius: 24px;
+                  padding: 22px 24px;
+                  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+                "
+              >
+                <h3
+                  style="
+                    margin-bottom: 8px;
+                    font-size: 1.05rem;
+                    color: var(--color-coral);
+                  "
+                >
+                  🅿 주차 안내
+                </h3>
+                <p style="margin: 6px 0; font-size: 0.9rem">
+                  · 건물 지하주차장 이용 가능<br />
+                  · 1시간 무료주차 제공<br />
+                  · 만차 시, 근처 공영주차장 안내드립니다
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <div class="footer-inner">
+          <div>© OOO BEAUTY. All rights reserved.</div>
+          <div>Design & Concept by OOO BEAUTY Studio</div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

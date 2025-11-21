@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>PORTFOLIO – OOO BEAUTY</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="site-wrap">
+      <!-- 플로팅 버튼 -->
+      <div class="fab-stack">
+        <a href="tel:01000000000" class="fab fab-phone"><span>📞</span></a>
+        <a href="contact.html" class="fab fab-chat"><span>💬</span></a>
+        <a
+          href="https://instagram.com"
+          target="_blank"
+          rel="noopener"
+          class="fab fab-instagram"
+          ><span>◎</span></a
+        >
+        <a href="contact.html" class="fab fab-form"><span>📝</span></a>
+      </div>
+
+      <!-- 헤더 -->
+      <header>
+        <div class="nav-bar">
+          <div class="logo">OOO <span>BEAUTY</span></div>
+          <nav class="nav-links">
+            <a href="index.html">HOME</a>
+            <a href="about.html">ABOUT</a>
+            <a href="services.html">SERVICE</a>
+            <a href="portfolio.html">PORTFOLIO</a>
+            <a href="contact.html">CONTACT</a>
+          </nav>
+        </div>
+      </header>
+
+      <!-- 메인 -->
+      <main>
+        <section>
+          <div class="container">
+            <div class="section-label">PORTFOLIO</div>
+            <h1 class="section-title">시술 포트폴리오</h1>
+            <p class="section-sub">
+              실제 시술과 유사한 AI 시뮬레이션 이미지를 활용해 스타일별 결과를
+              미리 확인하실 수 있습니다.
+            </p>
+
+            <!-- 필터 탭 -->
+            <div class="filter-tabs">
+              <button class="filter-btn active" data-filter="all">전체</button>
+              <button class="filter-btn" data-filter="lash">속눈썹</button>
+              <button class="filter-btn" data-filter="brow">눈썹</button>
+              <button class="filter-btn" data-filter="lip">립</button>
+            </div>
+
+            <!-- 포트폴리오 갤러리 -->
+            <div class="portfolio-gallery">
+              <!-- 속눈썹 -->
+              <div class="portfolio-item" data-category="lash">
+                <img src="images/lash_1.png" alt="속눈썹 포트폴리오 1" />
+              </div>
+              <div class="portfolio-item" data-category="lash">
+                <img src="images/lash_2.png" alt="속눈썹 포트폴리오 2" />
+              </div>
+              <div class="portfolio-item" data-category="lash">
+                <img src="images/lash_3.png" alt="속눈썹 포트폴리오 3" />
+              </div>
+
+              <!-- 눈썹 -->
+              <div class="portfolio-item" data-category="brow">
+                <img src="images/brow_1.png" alt="눈썹 포트폴리오 1" />
+              </div>
+              <div class="portfolio-item" data-category="brow">
+                <img src="images/brow_2.png" alt="눈썹 포트폴리오 2" />
+              </div>
+              <div class="portfolio-item" data-category="brow">
+                <img src="images/brow_3.png" alt="눈썹 포트폴리오 3" />
+              </div>
+
+              <!-- 립 -->
+              <div class="portfolio-item" data-category="lip">
+                <img src="images/lip_1.png" alt="립 포트폴리오 1" />
+              </div>
+              <div class="portfolio-item" data-category="lip">
+                <img src="images/lip_2.png" alt="립 포트폴리오 2" />
+              </div>
+              <div class="portfolio-item" data-category="lip">
+                <img src="images/lip_3.png" alt="립 포트폴리오 3" />
+              </div>
+            </div>
+
+            <!-- 리뷰 영역 -->
+            <div style="margin-top: 48px">
+              <div class="section-label">REVIEW</div>
+              <h2 class="section-title">고객의 경험이 우리의 기준입니다</h2>
+              <p class="section-sub">
+                시술의 완성도는 고객의 경험에서 증명됩니다. 실제로 남겨주신 후기
+                일부를 소개합니다.
+              </p>
+
+              <div class="reviews-grid">
+                <article class="review-card">
+                  <div class="review-meta">LASH · 재방문 고객</div>
+                  <div class="review-text">
+                    눈 모양에 맞게 너무 자연스럽게 연장해 주셔서 일상에서도 전혀
+                    과하지 않고 예뻐요. 관리 방법도 자세히 알려주셔서 유지력이
+                    좋아졌습니다.
+                  </div>
+                </article>
+                <article class="review-card">
+                  <div class="review-meta">BROW · 첫 시술 고객</div>
+                  <div class="review-text">
+                    얼굴형이랑 이미지에 맞춰서 디자인을 여러 가지로 제안해 주신
+                    게 인상 깊었어요. 아침에 눈썹 그릴 시간이 거의 필요
+                    없어졌습니다.
+                  </div>
+                </article>
+                <article class="review-card">
+                  <div class="review-meta">LIP · 톤 보정</div>
+                  <div class="review-text">
+                    입술이 늘 칙칙해서 고민이었는데, 제 피부톤에 맞는 컬러로
+                    자연스럽게 보정돼서 너무 만족스러워요. 민낯에도 생기가
+                    돌아요.
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+          <!-- .container 끝 -->
+        </section>
+      </main>
+
+      <!-- 푸터 -->
+      <footer>
+        <div class="footer-inner">
+          <div>© OOO BEAUTY. All rights reserved.</div>
+          <div>Design & Concept by OOO BEAUTY Studio</div>
+        </div>
+      </footer>
+    </div>
+
+    <!-- 필터 스크립트 -->
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const buttons = document.querySelectorAll(".filter-btn");
+        const items = document.querySelectorAll(".portfolio-item");
+
+        buttons.forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            const filter = btn.getAttribute("data-filter");
+
+            // 탭 active 처리
+            buttons.forEach(function (b) {
+              b.classList.remove("active");
+            });
+            btn.classList.add("active");
+
+            // 카드 필터링
+            items.forEach(function (item) {
+              const cat = item.getAttribute("data-category");
+              if (filter === "all" || filter === cat) {
+                item.classList.remove("hidden");
+              } else {
+                item.classList.add("hidden");
+              }
+            });
+          });
+        });
+      });
+    </script>
+  </body>
+</html>
